@@ -1,0 +1,22 @@
+# PHP
+config/database.php
+
+# Install helper (run once locally)
+install.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Screenshot tooling
+scripts/node_modules/
+scripts/package-lock.json
+scripts/docs/
+
+# Temp files
+_*.php
+_*.txt
+_*.json
+_*.html
